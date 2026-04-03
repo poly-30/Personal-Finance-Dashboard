@@ -1,0 +1,12 @@
+Date,Category,Description,Amount,Type,Payment_Method
+2026-04-03 23:12:43.455064,Gift,Birthday Gift Received,208,Income,Credit Card
+2026-04-03 23:12:47.501197,Investment,Stock Dividend,3957,Income,Credit Card
+2026-04-03 23:12:47.909193,Salary,Bonus Payment,3610,Income,Credit Card
+2026-04-03 23:12:49.144007,Investment,Interest from Savings,945,Income,Debit Card
+2026-04-03 23:12:49.836794,Salary,Freelance Project Income,4442,Income,Credit Card
+2026-04-03 23:12:53.045337,Investment,Stock Dividend,1879,Income,Bank Transfer
+2026-04-03 23:12:56.135677,Shopping,Mall shopping,4784,Expense,Bank Transfer
+2026-04-03 23:12:58.445992,Salary,Monthly Salary,1466,Income,Credit Card
+2026-04-03 23:12:59.233869,Salary,Monthly Salary,1410,Income,Bank Transfer
+2026-04-03 23:13:00.234779,Salary,Monthly Salary,2304,Income,Credit Card
+2026-04-03 23:13:01.235638,Gift,Cashback Reward,4379,Income,Bank Transfer
